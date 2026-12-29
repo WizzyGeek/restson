@@ -1,0 +1,47 @@
+[
+  {
+    "_id": "6b3422e1abe332a5ad3a5af6",
+    "index": 0,
+    "guid": "77e29a7f-0b5f-400d-adba-227e62b8f21e",
+    "isActive": false,
+    "balance": "$3,516.03",
+    "picture": "http://placehold.it/32x32",
+    "age": 35,
+    "eyeColor": "brown",
+    "name": "Jolene Hodges",
+    "gender": "female",
+    "company": "EXTREMO",
+    "email": "jolenehodges@extremo.com",
+    "phone": "+1 (831) 504-3803",
+    "address": "142 Elton Street, Hiwasse, Virginia, 1868",
+    "about": "Ad nisi laborum irure dolore deserunt non. Sunt irure elit ipsum fugiat veniam pariatur qui ea laborum ullamco consequat. Lorem labore aute in sunt irure incididunt. Nostrud id minim et ullamco duis aute ipsum magna in consequat tempor consectetur sunt.\r\n",
+    "registered": "2019-09-17T02:55:11 -06:-30",
+    "latitude": -50.400464,
+    "longitude": 50.444198,
+    "tags": [
+      "nisi",
+      "adipisicing",
+      "sint",
+      "mollit",
+      "occaecat",
+      "sunt",
+      "ut"
+    ],
+    "friends": [
+      {
+        "id": 0,
+        "name": "Cardenas Massey"
+      },
+      {
+        "id": 1,
+        "name": "Carney Holman"
+      },
+      {
+        "id": 2,
+        "name": "Stacie Simon"
+      }
+    ],
+    "greeting": "Hello, Jolene Hodges! You have 4 unread messages.",
+    "favoriteFruit": "strawberry"
+  }
+]

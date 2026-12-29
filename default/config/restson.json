@@ -1,0 +1,18 @@
+{
+    "@title": "test",
+    "def": {
+        "prefix": "/cool",
+        "routes": {
+            "/": {
+                "file": "./foobar.json",
+                "tags": ["foo"]
+            },
+            "/bax": {
+                "file": "./foobar.json",
+                "tags": ["foo"]
+            }
+
+        },
+        "tags": ["bar"]
+    }
+}

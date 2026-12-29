@@ -1,0 +1,28 @@
+{
+    "@title": "test",
+    "def": [
+        {
+            "prefix": "/notcool",
+            "routes": {
+                "/mhh/nff": {
+                    "file": "./foobar.json",
+                    "tags": ["foobar"]
+                },
+                "/bax": {
+                    "file": "./foobar.json",
+                    "tags": ["foo"]
+                }
+
+            },
+            "tags": ["bar"]
+        },
+        {
+            "routes": {
+                "/rax": {
+                    "file": "./restson.json",
+                    "tags": ["config"]
+                }
+            }
+        }
+    ]
+}
